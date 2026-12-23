@@ -1,0 +1,10 @@
+{
+  "updated": "auto",
+  "monday": { "title": "Basketball (soir)", "focus": "Match / collectif" },
+  "tuesday": { "title": "Haut & Dos (Maison)", "focus": "TRX, Marcy, kettlebell, Concept2" },
+  "wednesday": { "title": "Course / Cardio", "focus": "Endurance ou tempo" },
+  "thursday": { "title": "Bas & Gainage (Maison)", "focus": "Force + mobilité" },
+  "friday": { "title": "Full Body (Maison)", "focus": "Circuit + Concept2" },
+  "saturday": { "title": "Sortie longue / Récup", "focus": "Faible intensité" },
+  "sunday": { "title": "Repos actif", "focus": "Étirements / marche" }
+}
